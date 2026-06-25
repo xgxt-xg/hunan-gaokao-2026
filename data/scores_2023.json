@@ -1,0 +1,2486 @@
+{
+  "year": 2023,
+  "schools": [
+    {
+      "school_id": "10001",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 658,
+              "min_rank": 797,
+              "avg_score": 659,
+              "max_score": 669,
+              "enrollment": 36,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080910",
+              "major_name": "数据科学与大数据技术",
+              "min_score": 682,
+              "min_rank": 440,
+              "avg_score": 683,
+              "max_score": 685,
+              "enrollment": 36,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 669,
+              "min_rank": 263,
+              "avg_score": 674,
+              "max_score": 681,
+              "enrollment": 28,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 653,
+              "min_rank": 210,
+              "avg_score": 654,
+              "max_score": 661,
+              "enrollment": 25,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 643,
+              "min_rank": 337,
+              "avg_score": 646,
+              "max_score": 646,
+              "enrollment": 28,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 649,
+              "min_rank": 1,
+              "avg_score": 650,
+              "max_score": 654,
+              "enrollment": 21,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10002",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 660,
+              "min_rank": 313,
+              "avg_score": 664,
+              "max_score": 664,
+              "enrollment": 95,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 662,
+              "min_rank": 1026,
+              "avg_score": 668,
+              "max_score": 674,
+              "enrollment": 71,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080901",
+              "major_name": "计算机科学与技术",
+              "min_score": 686,
+              "min_rank": 324,
+              "avg_score": 692,
+              "max_score": 690,
+              "enrollment": 30,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 670,
+              "min_rank": 399,
+              "avg_score": 673,
+              "max_score": 674,
+              "enrollment": 54,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 662,
+              "min_rank": 562,
+              "avg_score": 665,
+              "max_score": 672,
+              "enrollment": 106,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 651,
+              "min_rank": 265,
+              "avg_score": 652,
+              "max_score": 657,
+              "enrollment": 55,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050201",
+              "major_name": "英语",
+              "min_score": 654,
+              "min_rank": 220,
+              "avg_score": 656,
+              "max_score": 659,
+              "enrollment": 39,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10246",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "100301",
+              "major_name": "口腔医学",
+              "min_score": 670,
+              "min_rank": 1836,
+              "avg_score": 671,
+              "max_score": 678,
+              "enrollment": 76,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "070101",
+              "major_name": "数学与应用数学",
+              "min_score": 656,
+              "min_rank": 1804,
+              "avg_score": 658,
+              "max_score": 668,
+              "enrollment": 116,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 646,
+              "min_rank": 2039,
+              "avg_score": 652,
+              "max_score": 656,
+              "enrollment": 75,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 633,
+              "min_rank": 1779,
+              "avg_score": 638,
+              "max_score": 637,
+              "enrollment": 52,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 637,
+              "min_rank": 1447,
+              "avg_score": 640,
+              "max_score": 640,
+              "enrollment": 23,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 625,
+              "min_rank": 816,
+              "avg_score": 626,
+              "max_score": 633,
+              "enrollment": 22,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10486",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "070101",
+              "major_name": "数学与应用数学",
+              "min_score": 634,
+              "min_rank": 5811,
+              "avg_score": 639,
+              "max_score": 641,
+              "enrollment": 95,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 650,
+              "min_rank": 5573,
+              "avg_score": 656,
+              "max_score": 654,
+              "enrollment": 112,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "080902",
+              "major_name": "软件工程",
+              "min_score": 643,
+              "min_rank": 5895,
+              "avg_score": 646,
+              "max_score": 651,
+              "enrollment": 39,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080202",
+              "major_name": "机械设计制造及其自动化",
+              "min_score": 630,
+              "min_rank": 5822,
+              "avg_score": 632,
+              "max_score": 640,
+              "enrollment": 25,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 625,
+              "min_rank": 6455,
+              "avg_score": 631,
+              "max_score": 632,
+              "enrollment": 89,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 592,
+              "min_rank": 3309,
+              "avg_score": 597,
+              "max_score": 598,
+              "enrollment": 27,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10487",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080901",
+              "major_name": "计算机科学与技术",
+              "min_score": 648,
+              "min_rank": 4589,
+              "avg_score": 649,
+              "max_score": 656,
+              "enrollment": 64,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 654,
+              "min_rank": 4464,
+              "avg_score": 656,
+              "max_score": 666,
+              "enrollment": 35,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "080601",
+              "major_name": "电气工程及其自动化",
+              "min_score": 638,
+              "min_rank": 5464,
+              "avg_score": 642,
+              "max_score": 642,
+              "enrollment": 93,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 611,
+              "min_rank": 3528,
+              "avg_score": 613,
+              "max_score": 615,
+              "enrollment": 48,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10558",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080202",
+              "major_name": "机械设计制造及其自动化",
+              "min_score": 628,
+              "min_rank": 8980,
+              "avg_score": 634,
+              "max_score": 636,
+              "enrollment": 81,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 626,
+              "min_rank": 8858,
+              "avg_score": 627,
+              "max_score": 632,
+              "enrollment": 53,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 631,
+              "min_rank": 8434,
+              "avg_score": 632,
+              "max_score": 643,
+              "enrollment": 95,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 600,
+              "min_rank": 4508,
+              "avg_score": 601,
+              "max_score": 603,
+              "enrollment": 19,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10561",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 609,
+              "min_rank": 10890,
+              "avg_score": 614,
+              "max_score": 614,
+              "enrollment": 117,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 622,
+              "min_rank": 10750,
+              "avg_score": 626,
+              "max_score": 628,
+              "enrollment": 85,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100301",
+              "major_name": "口腔医学",
+              "min_score": 633,
+              "min_rank": 9843,
+              "avg_score": 634,
+              "max_score": 637,
+              "enrollment": 109,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "050201",
+              "major_name": "英语",
+              "min_score": 593,
+              "min_rank": 5684,
+              "avg_score": 594,
+              "max_score": 595,
+              "enrollment": 40,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 585,
+              "min_rank": 5797,
+              "avg_score": 587,
+              "max_score": 588,
+              "enrollment": 27,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10610",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "070101",
+              "major_name": "数学与应用数学",
+              "min_score": 615,
+              "min_rank": 12804,
+              "avg_score": 616,
+              "max_score": 625,
+              "enrollment": 95,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080717",
+              "major_name": "人工智能",
+              "min_score": 622,
+              "min_rank": 12086,
+              "avg_score": 628,
+              "max_score": 633,
+              "enrollment": 26,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 616,
+              "min_rank": 13292,
+              "avg_score": 618,
+              "max_score": 621,
+              "enrollment": 77,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 582,
+              "min_rank": 6971,
+              "avg_score": 584,
+              "max_score": 587,
+              "enrollment": 15,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 593,
+              "min_rank": 7782,
+              "avg_score": 596,
+              "max_score": 598,
+              "enrollment": 50,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10532",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080202",
+              "major_name": "机械设计制造及其自动化",
+              "min_score": 601,
+              "min_rank": 20047,
+              "avg_score": 607,
+              "max_score": 612,
+              "enrollment": 32,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 612,
+              "min_rank": 19306,
+              "avg_score": 613,
+              "max_score": 615,
+              "enrollment": 99,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080910",
+              "major_name": "数据科学与大数据技术",
+              "min_score": 613,
+              "min_rank": 19265,
+              "avg_score": 618,
+              "max_score": 618,
+              "enrollment": 32,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 582,
+              "min_rank": 11215,
+              "avg_score": 586,
+              "max_score": 584,
+              "enrollment": 51,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 589,
+              "min_rank": 10815,
+              "avg_score": 594,
+              "max_score": 591,
+              "enrollment": 41,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 573,
+              "min_rank": 11891,
+              "avg_score": 578,
+              "max_score": 577,
+              "enrollment": 31,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10533",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 593,
+              "min_rank": 19315,
+              "avg_score": 596,
+              "max_score": 603,
+              "enrollment": 65,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080202",
+              "major_name": "机械设计制造及其自动化",
+              "min_score": 600,
+              "min_rank": 17804,
+              "avg_score": 604,
+              "max_score": 612,
+              "enrollment": 97,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080717",
+              "major_name": "人工智能",
+              "min_score": 612,
+              "min_rank": 17010,
+              "avg_score": 617,
+              "max_score": 618,
+              "enrollment": 89,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 573,
+              "min_rank": 10287,
+              "avg_score": 576,
+              "max_score": 577,
+              "enrollment": 25,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050201",
+              "major_name": "英语",
+              "min_score": 581,
+              "min_rank": 10406,
+              "avg_score": 586,
+              "max_score": 589,
+              "enrollment": 48,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10542",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080910",
+              "major_name": "数据科学与大数据技术",
+              "min_score": 577,
+              "min_rank": 41031,
+              "avg_score": 578,
+              "max_score": 588,
+              "enrollment": 44,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 569,
+              "min_rank": 42061,
+              "avg_score": 574,
+              "max_score": 575,
+              "enrollment": 116,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080717",
+              "major_name": "人工智能",
+              "min_score": 582,
+              "min_rank": 39831,
+              "avg_score": 588,
+              "max_score": 589,
+              "enrollment": 89,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 577,
+              "min_rank": 40873,
+              "avg_score": 578,
+              "max_score": 581,
+              "enrollment": 106,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "050201",
+              "major_name": "英语",
+              "min_score": 554,
+              "min_rank": 23648,
+              "avg_score": 557,
+              "max_score": 557,
+              "enrollment": 43,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 555,
+              "min_rank": 24256,
+              "avg_score": 560,
+              "max_score": 557,
+              "enrollment": 22,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10530",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080902",
+              "major_name": "软件工程",
+              "min_score": 562,
+              "min_rank": 52967,
+              "avg_score": 564,
+              "max_score": 565,
+              "enrollment": 64,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070101",
+              "major_name": "数学与应用数学",
+              "min_score": 554,
+              "min_rank": 55407,
+              "avg_score": 555,
+              "max_score": 562,
+              "enrollment": 51,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080601",
+              "major_name": "电气工程及其自动化",
+              "min_score": 562,
+              "min_rank": 53653,
+              "avg_score": 568,
+              "max_score": 566,
+              "enrollment": 70,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 576,
+              "min_rank": 51036,
+              "avg_score": 580,
+              "max_score": 588,
+              "enrollment": 120,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 539,
+              "min_rank": 58483,
+              "avg_score": 541,
+              "max_score": 544,
+              "enrollment": 47,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 531,
+              "min_rank": 31825,
+              "avg_score": 533,
+              "max_score": 535,
+              "enrollment": 25,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 530,
+              "min_rank": 31203,
+              "avg_score": 534,
+              "max_score": 538,
+              "enrollment": 17,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10536",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 531,
+              "min_rank": 81965,
+              "avg_score": 532,
+              "max_score": 537,
+              "enrollment": 76,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080601",
+              "major_name": "电气工程及其自动化",
+              "min_score": 540,
+              "min_rank": 79445,
+              "avg_score": 541,
+              "max_score": 547,
+              "enrollment": 69,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 542,
+              "min_rank": 80003,
+              "avg_score": 546,
+              "max_score": 553,
+              "enrollment": 67,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 509,
+              "min_rank": 46470,
+              "avg_score": 514,
+              "max_score": 513,
+              "enrollment": 17,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10534",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "100301",
+              "major_name": "口腔医学",
+              "min_score": 541,
+              "min_rank": 81125,
+              "avg_score": 546,
+              "max_score": 547,
+              "enrollment": 57,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "080202",
+              "major_name": "机械设计制造及其自动化",
+              "min_score": 523,
+              "min_rank": 87644,
+              "avg_score": 527,
+              "max_score": 526,
+              "enrollment": 91,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 549,
+              "min_rank": 80059,
+              "avg_score": 555,
+              "max_score": 555,
+              "enrollment": 71,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 514,
+              "min_rank": 91115,
+              "avg_score": 520,
+              "max_score": 522,
+              "enrollment": 104,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 507,
+              "min_rank": 50083,
+              "avg_score": 510,
+              "max_score": 512,
+              "enrollment": 33,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050201",
+              "major_name": "英语",
+              "min_score": 500,
+              "min_rank": 49639,
+              "avg_score": 504,
+              "max_score": 507,
+              "enrollment": 39,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10541",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 559,
+              "min_rank": 72085,
+              "avg_score": 563,
+              "max_score": 571,
+              "enrollment": 102,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "080202",
+              "major_name": "机械设计制造及其自动化",
+              "min_score": 540,
+              "min_rank": 79053,
+              "avg_score": 544,
+              "max_score": 550,
+              "enrollment": 81,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 528,
+              "min_rank": 82680,
+              "avg_score": 533,
+              "max_score": 538,
+              "enrollment": 119,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080901",
+              "major_name": "计算机科学与技术",
+              "min_score": 550,
+              "min_rank": 75036,
+              "avg_score": 551,
+              "max_score": 557,
+              "enrollment": 90,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 546,
+              "min_rank": 77502,
+              "avg_score": 551,
+              "max_score": 554,
+              "enrollment": 36,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "050201",
+              "major_name": "英语",
+              "min_score": 517,
+              "min_rank": 44870,
+              "avg_score": 518,
+              "max_score": 519,
+              "enrollment": 30,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10555",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "070101",
+              "major_name": "数学与应用数学",
+              "min_score": 524,
+              "min_rank": 92359,
+              "avg_score": 530,
+              "max_score": 533,
+              "enrollment": 88,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 523,
+              "min_rank": 92968,
+              "avg_score": 525,
+              "max_score": 526,
+              "enrollment": 38,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100301",
+              "major_name": "口腔医学",
+              "min_score": 542,
+              "min_rank": 86005,
+              "avg_score": 544,
+              "max_score": 553,
+              "enrollment": 84,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 543,
+              "min_rank": 84890,
+              "avg_score": 545,
+              "max_score": 547,
+              "enrollment": 83,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 497,
+              "min_rank": 53494,
+              "avg_score": 502,
+              "max_score": 501,
+              "enrollment": 43,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10537",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 514,
+              "min_rank": 105299,
+              "avg_score": 517,
+              "max_score": 520,
+              "enrollment": 106,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070301",
+              "major_name": "化学",
+              "min_score": 510,
+              "min_rank": 106861,
+              "avg_score": 515,
+              "max_score": 520,
+              "enrollment": 105,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "080717",
+              "major_name": "人工智能",
+              "min_score": 525,
+              "min_rank": 99755,
+              "avg_score": 529,
+              "max_score": 529,
+              "enrollment": 116,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 511,
+              "min_rank": 105904,
+              "avg_score": 514,
+              "max_score": 519,
+              "enrollment": 65,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 502,
+              "min_rank": 59554,
+              "avg_score": 504,
+              "max_score": 504,
+              "enrollment": 41,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050101",
+              "major_name": "汉语言文学",
+              "min_score": 495,
+              "min_rank": 60353,
+              "avg_score": 499,
+              "max_score": 500,
+              "enrollment": 18,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 490,
+              "min_rank": 60039,
+              "avg_score": 495,
+              "max_score": 497,
+              "enrollment": 16,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10538",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080901",
+              "major_name": "计算机科学与技术",
+              "min_score": 534,
+              "min_rank": 94408,
+              "avg_score": 538,
+              "max_score": 545,
+              "enrollment": 120,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080601",
+              "major_name": "电气工程及其自动化",
+              "min_score": 529,
+              "min_rank": 96833,
+              "avg_score": 534,
+              "max_score": 535,
+              "enrollment": 87,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 524,
+              "min_rank": 96945,
+              "avg_score": 528,
+              "max_score": 534,
+              "enrollment": 28,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 512,
+              "min_rank": 102489,
+              "avg_score": 518,
+              "max_score": 521,
+              "enrollment": 117,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 486,
+              "min_rank": 57245,
+              "avg_score": 487,
+              "max_score": 491,
+              "enrollment": 52,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10531",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "070101",
+              "major_name": "数学与应用数学",
+              "min_score": 491,
+              "min_rank": 136840,
+              "avg_score": 492,
+              "max_score": 498,
+              "enrollment": 73,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080717",
+              "major_name": "人工智能",
+              "min_score": 500,
+              "min_rank": 131432,
+              "avg_score": 504,
+              "max_score": 508,
+              "enrollment": 68,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070301",
+              "major_name": "化学",
+              "min_score": 485,
+              "min_rank": 140201,
+              "avg_score": 489,
+              "max_score": 492,
+              "enrollment": 35,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 472,
+              "min_rank": 78400,
+              "avg_score": 473,
+              "max_score": 480,
+              "enrollment": 16,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 462,
+              "min_rank": 78301,
+              "avg_score": 467,
+              "max_score": 465,
+              "enrollment": 30,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "11535",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080910",
+              "major_name": "数据科学与大数据技术",
+              "min_score": 504,
+              "min_rank": 119811,
+              "avg_score": 507,
+              "max_score": 509,
+              "enrollment": 102,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 519,
+              "min_rank": 113675,
+              "avg_score": 525,
+              "max_score": 523,
+              "enrollment": 45,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "070301",
+              "major_name": "化学",
+              "min_score": 491,
+              "min_rank": 125473,
+              "avg_score": 496,
+              "max_score": 494,
+              "enrollment": 64,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 491,
+              "min_rank": 127031,
+              "avg_score": 495,
+              "max_score": 500,
+              "enrollment": 116,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 491,
+              "min_rank": 124953,
+              "avg_score": 496,
+              "max_score": 497,
+              "enrollment": 38,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "050201",
+              "major_name": "英语",
+              "min_score": 465,
+              "min_rank": 70792,
+              "avg_score": 470,
+              "max_score": 470,
+              "enrollment": 38,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 486,
+              "min_rank": 70779,
+              "avg_score": 487,
+              "max_score": 494,
+              "enrollment": 41,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 461,
+              "min_rank": 70297,
+              "avg_score": 465,
+              "max_score": 465,
+              "enrollment": 55,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "11342",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080601",
+              "major_name": "电气工程及其自动化",
+              "min_score": 474,
+              "min_rank": 157298,
+              "avg_score": 479,
+              "max_score": 484,
+              "enrollment": 84,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 465,
+              "min_rank": 163872,
+              "avg_score": 471,
+              "max_score": 477,
+              "enrollment": 59,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 455,
+              "min_rank": 169622,
+              "avg_score": 457,
+              "max_score": 459,
+              "enrollment": 60,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100301",
+              "major_name": "口腔医学",
+              "min_score": 486,
+              "min_rank": 149922,
+              "avg_score": 490,
+              "max_score": 498,
+              "enrollment": 103,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10546",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080901",
+              "major_name": "计算机科学与技术",
+              "min_score": 476,
+              "min_rank": 158929,
+              "avg_score": 478,
+              "max_score": 484,
+              "enrollment": 58,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 457,
+              "min_rank": 171951,
+              "avg_score": 462,
+              "max_score": 464,
+              "enrollment": 96,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070101",
+              "major_name": "数学与应用数学",
+              "min_score": 463,
+              "min_rank": 166900,
+              "avg_score": 465,
+              "max_score": 467,
+              "enrollment": 55,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080601",
+              "major_name": "电气工程及其自动化",
+              "min_score": 473,
+              "min_rank": 163478,
+              "avg_score": 477,
+              "max_score": 484,
+              "enrollment": 55,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "11527",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "070301",
+              "major_name": "化学",
+              "min_score": 449,
+              "min_rank": 181403,
+              "avg_score": 453,
+              "max_score": 455,
+              "enrollment": 64,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 450,
+              "min_rank": 183179,
+              "avg_score": 453,
+              "max_score": 460,
+              "enrollment": 95,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "120203",
+              "major_name": "会计学",
+              "min_score": 447,
+              "min_rank": 184344,
+              "avg_score": 451,
+              "max_score": 458,
+              "enrollment": 67,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080901",
+              "major_name": "计算机科学与技术",
+              "min_score": 467,
+              "min_rank": 169228,
+              "avg_score": 471,
+              "max_score": 474,
+              "enrollment": 64,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080902",
+              "major_name": "软件工程",
+              "min_score": 464,
+              "min_rank": 170856,
+              "avg_score": 465,
+              "max_score": 470,
+              "enrollment": 65,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10547",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080601",
+              "major_name": "电气工程及其自动化",
+              "min_score": 448,
+              "min_rank": 181429,
+              "avg_score": 453,
+              "max_score": 459,
+              "enrollment": 101,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080910",
+              "major_name": "数据科学与大数据技术",
+              "min_score": 450,
+              "min_rank": 179324,
+              "avg_score": 452,
+              "max_score": 457,
+              "enrollment": 54,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 440,
+              "min_rank": 186736,
+              "avg_score": 443,
+              "max_score": 443,
+              "enrollment": 115,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 440,
+              "min_rank": 188149,
+              "avg_score": 443,
+              "max_score": 443,
+              "enrollment": 31,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 437,
+              "min_rank": 190518,
+              "avg_score": 443,
+              "max_score": 442,
+              "enrollment": 106,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10548",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 462,
+              "min_rank": 174453,
+              "avg_score": 464,
+              "max_score": 465,
+              "enrollment": 57,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 434,
+              "min_rank": 195282,
+              "avg_score": 435,
+              "max_score": 443,
+              "enrollment": 87,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 436,
+              "min_rank": 191995,
+              "avg_score": 442,
+              "max_score": 439,
+              "enrollment": 44,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10551",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080717",
+              "major_name": "人工智能",
+              "min_score": 447,
+              "min_rank": 185723,
+              "avg_score": 452,
+              "max_score": 459,
+              "enrollment": 53,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080910",
+              "major_name": "数据科学与大数据技术",
+              "min_score": 445,
+              "min_rank": 187792,
+              "avg_score": 449,
+              "max_score": 455,
+              "enrollment": 63,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080902",
+              "major_name": "软件工程",
+              "min_score": 447,
+              "min_rank": 186309,
+              "avg_score": 450,
+              "max_score": 459,
+              "enrollment": 104,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 420,
+              "min_rank": 204124,
+              "avg_score": 426,
+              "max_score": 424,
+              "enrollment": 51,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10545",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080717",
+              "major_name": "人工智能",
+              "min_score": 449,
+              "min_rank": 188858,
+              "avg_score": 451,
+              "max_score": 452,
+              "enrollment": 77,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070301",
+              "major_name": "化学",
+              "min_score": 432,
+              "min_rank": 201994,
+              "avg_score": 437,
+              "max_score": 442,
+              "enrollment": 62,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "080910",
+              "major_name": "数据科学与大数据技术",
+              "min_score": 442,
+              "min_rank": 191364,
+              "avg_score": 445,
+              "max_score": 449,
+              "enrollment": 114,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 435,
+              "min_rank": 199016,
+              "avg_score": 441,
+              "max_score": 441,
+              "enrollment": 58,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10553",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080910",
+              "major_name": "数据科学与大数据技术",
+              "min_score": 441,
+              "min_rank": 194081,
+              "avg_score": 444,
+              "max_score": 446,
+              "enrollment": 34,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 419,
+              "min_rank": 209911,
+              "avg_score": 422,
+              "max_score": 431,
+              "enrollment": 120,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070301",
+              "major_name": "化学",
+              "min_score": 431,
+              "min_rank": 204365,
+              "avg_score": 434,
+              "max_score": 441,
+              "enrollment": 40,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "100301",
+              "major_name": "口腔医学",
+              "min_score": 452,
+              "min_rank": 186746,
+              "avg_score": 455,
+              "max_score": 461,
+              "enrollment": 59,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "11077",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 472,
+              "min_rank": 157607,
+              "avg_score": 475,
+              "max_score": 484,
+              "enrollment": 57,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080902",
+              "major_name": "软件工程",
+              "min_score": 481,
+              "min_rank": 149548,
+              "avg_score": 483,
+              "max_score": 493,
+              "enrollment": 100,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 492,
+              "min_rank": 143454,
+              "avg_score": 498,
+              "max_score": 499,
+              "enrollment": 98,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "080901",
+              "major_name": "计算机科学与技术",
+              "min_score": 484,
+              "min_rank": 148386,
+              "avg_score": 486,
+              "max_score": 494,
+              "enrollment": 91,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        },
+        {
+          "batch": "undergrad",
+          "subject_group": "history",
+          "majors": [
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 446,
+              "min_rank": 89826,
+              "avg_score": 447,
+              "max_score": 451,
+              "enrollment": 37,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "050201",
+              "major_name": "英语",
+              "min_score": 450,
+              "min_rank": 89476,
+              "avg_score": 451,
+              "max_score": 458,
+              "enrollment": 25,
+              "subject_requirements": [
+                "history"
+              ]
+            },
+            {
+              "major_code": "030101",
+              "major_name": "法学",
+              "min_score": 458,
+              "min_rank": 89833,
+              "avg_score": 461,
+              "max_score": 465,
+              "enrollment": 40,
+              "subject_requirements": [
+                "history"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "11528",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080717",
+              "major_name": "人工智能",
+              "min_score": 465,
+              "min_rank": 167453,
+              "avg_score": 469,
+              "max_score": 476,
+              "enrollment": 25,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080601",
+              "major_name": "电气工程及其自动化",
+              "min_score": 465,
+              "min_rank": 170798,
+              "avg_score": 470,
+              "max_score": 475,
+              "enrollment": 77,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 459,
+              "min_rank": 170789,
+              "avg_score": 464,
+              "max_score": 467,
+              "enrollment": 104,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070201",
+              "major_name": "物理学",
+              "min_score": 455,
+              "min_rank": 176064,
+              "avg_score": 459,
+              "max_score": 458,
+              "enrollment": 51,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "12303",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "100201",
+              "major_name": "临床医学",
+              "min_score": 450,
+              "min_rank": 188165,
+              "avg_score": 451,
+              "max_score": 462,
+              "enrollment": 55,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 424,
+              "min_rank": 210946,
+              "avg_score": 427,
+              "max_score": 435,
+              "enrollment": 26,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 426,
+              "min_rank": 208764,
+              "avg_score": 427,
+              "max_score": 432,
+              "enrollment": 39,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "school_id": "10823",
+      "batches": [
+        {
+          "batch": "undergrad",
+          "subject_group": "physics",
+          "majors": [
+            {
+              "major_code": "080703",
+              "major_name": "通信工程",
+              "min_score": 435,
+              "min_rank": 206036,
+              "avg_score": 439,
+              "max_score": 445,
+              "enrollment": 85,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "081001",
+              "major_name": "土木工程",
+              "min_score": 419,
+              "min_rank": 216199,
+              "avg_score": 424,
+              "max_score": 424,
+              "enrollment": 74,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "020301",
+              "major_name": "金融学",
+              "min_score": 422,
+              "min_rank": 214181,
+              "avg_score": 427,
+              "max_score": 433,
+              "enrollment": 120,
+              "subject_requirements": [
+                "physics"
+              ]
+            },
+            {
+              "major_code": "070301",
+              "major_name": "化学",
+              "min_score": 421,
+              "min_rank": 214954,
+              "avg_score": 422,
+              "max_score": 428,
+              "enrollment": 78,
+              "subject_requirements": [
+                "physics",
+                "chemistry"
+              ]
+            },
+            {
+              "major_code": "082501",
+              "major_name": "环境工程",
+              "min_score": 414,
+              "min_rank": 221676,
+              "avg_score": 419,
+              "max_score": 421,
+              "enrollment": 25,
+              "subject_requirements": [
+                "physics"
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

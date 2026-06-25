@@ -1,0 +1,179 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>湖南高考志愿分析 · 2026</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="site-title">湖南高考志愿分析 <span class="year-badge">2026</span></h1>
+      <p class="site-subtitle">基于历年录取数据的智能志愿参考工具</p>
+    </div>
+  </header>
+
+  <main class="container" id="app">
+    <!-- 步骤一：输入区 -->
+    <section class="step" id="step-input">
+      <div class="input-section">
+        <div class="input-group">
+          <label class="input-label" for="score-input">你的高考分数</label>
+          <input type="number" id="score-input" class="input-field" placeholder="输入0-750的分数" min="0" max="750" autofocus>
+          <div class="input-error" id="score-error"></div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label">首选科目</label>
+          <div class="subject-group">
+            <div class="subject-option" data-subject="physics" data-primary>🔬 物理</div>
+            <div class="subject-option" data-subject="history" data-primary>📚 历史</div>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label">再选科目（选2门）</label>
+          <div class="subject-group subject-grid-4">
+            <div class="subject-option secondary-subject-option" data-subject="chemistry">🧪 化学</div>
+            <div class="subject-option secondary-subject-option" data-subject="biology">🧬 生物</div>
+            <div class="subject-option secondary-subject-option" data-subject="politics">⚖️ 政治</div>
+            <div class="subject-option secondary-subject-option" data-subject="geography">🌍 地理</div>
+          </div>
+        </div>
+
+        <div class="input-group">
+          <label class="input-label">报考批次</label>
+          <div class="batch-select">
+            <div class="batch-option selected" data-batch="undergrad">本科批</div>
+            <div class="batch-option" data-batch="associate">专科批</div>
+          </div>
+        </div>
+
+        <button class="btn btn-primary" id="btn-analyze" disabled style="width:100%;margin-top:8px;">
+          🔍 开始分析
+        </button>
+      </div>
+    </section>
+
+    <!-- 步骤二：结果概览 -->
+    <section class="step" id="step-results" style="display:none;">
+      <h2 class="step-title">📊 分析结果</h2>
+      <div id="results-loading" style="display:none;text-align:center;padding:40px;">
+        <div class="skeleton skeleton-card" style="width:100%;height:200px;"></div>
+      </div>
+      <div id="results-content">
+      <div class="rank-display">
+        <p style="color:var(--text-secondary);font-size:14px;margin-bottom:4px;">
+          你的分数 <strong id="rank-display-score">-</strong> 分（<span id="rank-display-subject">-</span>）
+        </p>
+        <div class="rank-number" id="rank-display-number">-</div>
+        <p style="color:var(--text-secondary);font-size:13px;">全省排名（2025年参考）</p>
+      </div>
+
+      <div class="results-grid">
+        <div>
+          <div class="column-header">🚀 冲刺 <span class="count" id="rush-count">(0所)</span></div>
+          <div id="rush-list"></div>
+        </div>
+        <div>
+          <div class="column-header">✅ 稳妥 <span class="count" id="safe-count">(0所)</span></div>
+          <div id="safe-list"></div>
+        </div>
+        <div>
+          <div class="column-header">🛡️ 保底 <span class="count" id="guarantee-count">(0所)</span></div>
+          <div id="guarantee-list"></div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:24px;">
+        <button class="btn btn-secondary btn-sm" id="btn-back-to-input">
+          ↩ 重新输入分数
+        </button>
+      </div>
+      </div>
+    </section>
+
+    <!-- 步骤四：对比工具 -->
+    <section class="step" id="step-compare" style="display:none;">
+      <h2 class="step-title">⚖️ 院校对比</h2>
+      <div style="overflow-x:auto;">
+        <table class="compare-table">
+          <thead id="compare-thead">
+            <tr>
+              <th style="min-width:120px;">对比项</th>
+              <th>院校1</th>
+              <th>院校2</th>
+              <th>院校3</th>
+              <th>院校4</th>
+            </tr>
+          </thead>
+          <tbody id="compare-table-body"></tbody>
+        </table>
+      </div>
+      <div style="text-align:center;margin-top:24px;">
+        <button class="btn btn-secondary btn-sm" id="btn-back-from-compare">↩ 返回结果</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 详情遮罩 -->
+  <div class="detail-overlay" id="detail-overlay"></div>
+
+  <!-- 详情面板 -->
+  <div class="detail-panel" id="detail-panel">
+    <div class="detail-header">
+      <div>
+        <h3 id="detail-school-name" style="font-size:20px;"></h3>
+        <div style="font-size:13px;color:var(--text-secondary);margin-top:4px;">
+          2026预测录取分：<strong id="detail-predicted-score" style="color:var(--color-accent);">-</strong> 分 ·
+          录取概率：<strong id="detail-probability" style="color:var(--color-safe);">-</strong>
+        </div>
+      </div>
+      <button class="detail-close" id="detail-close">✕</button>
+    </div>
+    <div class="detail-body">
+      <h4 style="margin-bottom:12px;">📈 历年录取分数趋势</h4>
+      <div class="chart-container">
+        <canvas id="chart-score-trend"></canvas>
+      </div>
+      <h4 style="margin-bottom:12px;">📊 历年录取位次趋势</h4>
+      <div class="chart-container">
+        <canvas id="chart-rank-trend"></canvas>
+      </div>
+      <h4 style="margin-bottom:12px;">📋 各专业录取明细（2025年）</h4>
+      <div style="overflow-x:auto;">
+        <table class="major-table">
+          <thead>
+            <tr>
+              <th>专业名称</th>
+              <th>最低分</th>
+              <th>最低位次</th>
+              <th>招生人数</th>
+              <th>选科要求</th>
+            </tr>
+          </thead>
+          <tbody id="major-table-body"></tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <!-- 底部对比栏 -->
+  <div class="compare-bar" id="compare-bar">
+    <span style="font-weight:600;white-space:nowrap;">⚖️ 对比列表</span>
+    <div class="compare-list" id="compare-list"></div>
+    <button class="btn btn-primary btn-sm" id="btn-compare-go" style="white-space:nowrap;">开始对比</button>
+    <button class="btn btn-secondary btn-sm" id="btn-compare-clear" style="white-space:nowrap;">清空</button>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>数据来源：湖南省教育考试院、教育部阳光高考平台 · 仅供参考，不构成报考建议</p>
+    </div>
+  </footer>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
